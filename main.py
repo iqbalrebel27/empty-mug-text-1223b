@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
 """What your empty mug texts you at 3pm, at most 160 characters.
 
-Empty since 9:14, and at 3pm the ceiling starts dripping into the
-mug. Three beats: the timestamp proves it is the mug texting, the
-rising drip count is the twist still happening, and the refill plea
-lands before the mug gets promoted to bucket.
+Empty since 8:47, and at 3pm Omar tapes a "water off 3:20" sign on
+the kitchen door. Three beats: the timestamp proves it is the mug
+texting, the queue of six coworkers at the kettle is the twist
+still happening, and the refill plea is a race against the shutoff.
 """
 
 import os
 
 TEXT = (
-    "3pm, your mug, empty since 9:14, and the ceiling just started "
-    "dripping into me. 47 drops so far. refill me with coffee before "
-    "i get promoted to bucket"
+    "3pm, your mug, empty since 8:47, and omar taped 'water off "
+    "3:20' on the kitchen. six coworkers already queue at the "
+    "kettle. refill me with coffee first"
 )
 
 # Hard gate: one line, 160 characters max, lowercase texting voice.
